@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@source "../**/*.{ts,tsx}";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+.rfu-dot-flashing {
+  position: relative;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: #9880ff;
+  color: #9880ff;
+  animation: rfu-dot-flashing 1s infinite linear alternate;
+  animation-delay: 0.5s;
+}
+
+.rfu-dot-flashing::before,
+.rfu-dot-flashing::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: #9880ff;
+}
+
+.rfu-dot-flashing::before {
+  left: -15px;
+  animation: rfu-dot-flashing 1s infinite alternate;
+  animation-delay: 0s;
+}
+
+.rfu-dot-flashing::after {
+  left: 15px;
+  animation: rfu-dot-flashing 1s infinite alternate;
+  animation-delay: 1s;
+}
+
+@keyframes rfu-dot-flashing {
+  0% {
+    background-color: #9880ff;
+  }
+
+  50%,
+  100% {
+    background-color: rgba(152, 128, 255, 0.2);
+  }
+}

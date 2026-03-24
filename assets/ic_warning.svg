@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <g id="ic_warning" transform="translate(-262 -5830)">
+    <rect id="Rectangle_3426" data-name="Rectangle 3426" width="28" height="28" rx="6" transform="translate(262 5830)" fill="rgba(237,94,94,0)"/>
+    <path id="ic_warning-2" data-name="ic_warning" d="M4.463,20.993h15.01a2,2,0,0,0,1.724-3l-7.505-13a1.99,1.99,0,0,0-3.449,0l-7.505,13a2,2,0,0,0,1.724,3Zm7.505-7a1,1,0,0,1-1-1V11a1,1,0,1,1,1.993,0v2A1,1,0,0,1,11.969,14Zm1,4H10.972v-2h1.993Z" transform="translate(264 5831)" fill="#ed5e5e"/>
+  </g>
+</svg>

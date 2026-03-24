@@ -1,0 +1,13 @@
+<svg id="ic_upload" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="Group_1761" data-name="Group 1761">
+    <rect id="Rectangle_1805" data-name="Rectangle 1805" width="32" height="32" fill="none"/>
+    <g id="file_upload_black_24dp_1_" data-name="file_upload_black_24dp (1)" transform="translate(4 4)">
+      <g id="Group_5630" data-name="Group 5630">
+        <rect id="Rectangle_4046" data-name="Rectangle 4046" width="24" height="24" fill="none"/>
+      </g>
+      <g id="Group_5631" data-name="Group 5631">
+        <path id="Path_18634" data-name="Path 18634" d="M7.4,10H8.99v5a1,1,0,0,0,1,1h4a1,1,0,0,0,1-1V10h1.59a1,1,0,0,0,.71-1.71L12.7,3.7a1,1,0,0,0-1.41,0L6.7,8.29A1,1,0,0,0,7.4,10ZM5,19a1,1,0,0,0,1,1H18a1,1,0,0,0,0-2H6A1,1,0,0,0,5,19Z" fill="#313850"/>
+      </g>
+    </g>
+  </g>
+</svg>
