@@ -2,7 +2,16 @@
 
 Tailwind-first React file upload component with popup progress UI.
 
+## Scrennshots
+<img width="1920" height="869" alt="screenshot-original-1774364721252" src="https://github.com/user-attachments/assets/d72cc5b0-210f-42d2-aa6f-dbb4d027af63" />
+<img width="1920" height="869" alt="screenshot-original-1774364810207" src="https://github.com/user-attachments/assets/3c7fd57b-04a8-4ad6-b965-7f8778c65086" />
+<img width="1920" height="869" alt="screenshot-original-1774364823103" src="https://github.com/user-attachments/assets/5e9f4222-334c-437f-8dd2-1e9aae21abb4" />
+<img width="1920" height="869" alt="screenshot-original-1774364845386" src="https://github.com/user-attachments/assets/5e226c0a-bacb-40b8-a4e7-c6be4eccfca8" />
+<img width="1920" height="869" alt="screenshot-original-1774364763716" src="https://github.com/user-attachments/assets/6e0df8c6-89f3-432e-a4be-3d9db28e1aaf" />
+<img width="250" height="747" alt="screenshot-original-1774364863632" src="https://github.com/user-attachments/assets/f904e871-c7df-4942-b8ef-1225cc13d691" />
+
 ## Install
+
 
 ```bash
 npm i react-file-upload-tailwind
